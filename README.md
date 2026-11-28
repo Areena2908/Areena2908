@@ -11,11 +11,16 @@
 ---
 
 ### 🚀 About Me
-I am a Supply Chain Analyst with 6+ years of experience in supply chain, procurement, logistics, and operations analytics. I specialize in transforming supply chain data into clear insights, dashboards, and actionable solutions that help teams improve performance and make better business decisions.
+I am a Data Science graduate from George Washington University and a Microsoft Certified Fabric Analytics Engineer Associate (DP-600), with a background in Information Technology and Business Management.
+I enjoy building end-to-end data solutions, developing machine learning models, automating data pipelines, and transforming complex datasets into meaningful insights. My interests span Artificial Intelligence, Data Engineering, Business Intelligence, and Operations Analytics.
 
-* **🔭 Currently focusing on:** Supply Chain Analytics, Procurement, Demand Forecasting, and Operations Analytics.
-* **💡 Superpowers:** Building KPI dashboards, analyzing supplier performance and risk, optimizing inventory, and turning complex data into actionable insights.
-* **📫 Reach me at:** [fnuareena@itjobinbox.com](mailto:fnuareena@itjobinbox.com) | [LinkedIn](https://www.linkedin.com/in/fnu-areena-818763167/)
+* **🎓 Education:** MS in Data Science | MBA in Human Resources | B.Tech in Information Technology.
+* **🏅 Certification:** Microsoft Certified: Fabric Analytics Engineer Associate (DP-600).
+* **🔭 Currently focusing on:** Artificial Intelligence, Machine Learning, Data Engineering, and Business Analytics.
+* **🌱 Currently exploring:** Open-Source LLMs, AI-powered applications, and modern web development.
+* **💡 Technical strengths:** Predictive modeling, API integration, data pipelines, interactive dashboards, and business problem-solving.
+* **💡 Technical strengths:** Predictive modeling, API integration, data pipelines, interactive dashboards, and business problem-solving.
+* **📫 Reach me at:** [erareena29@gmail.com](mailto:erareena29@gmail.com) 
 
 <br>
 
